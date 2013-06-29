@@ -1,4 +1,4 @@
 Welcome to the Clunk Wiki!
 
-* [Introduction](Introduction)
-* [FX Objects](FX-Objects)
+* [Introduction](wiki/Introduction)
+* [FX Objects](wiki/FX-Objects)
