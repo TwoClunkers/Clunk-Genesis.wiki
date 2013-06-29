@@ -1,1 +1,1 @@
-Welcome to the Clunk-Genesis wiki!
+This wiki explains the various object systems within Clunk.
