@@ -1,1 +1,1 @@
-**[LaserBeam](FX-Objects/LaserBeam)** Shoots a predefined laser effect including a sparking particle effect at point of impact, it also damages the hit Block.
+**[LaserBeam](/FX-Objects/LaserBeam)** Shoots a predefined laser effect including a sparking particle effect at point of impact, it also damages the hit Block.
