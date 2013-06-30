@@ -3,4 +3,5 @@ Welcome to the Clunk Wiki!
 * [Introduction](wiki/Introduction)
 
 ##### the code
+* [Inventory](wiki/Inventory)
 * [FX Objects](wiki/FX-Objects)
