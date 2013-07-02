@@ -33,6 +33,8 @@ var **contents**: InventoryItem[] = new InventoryItem[12]; //this holds the item
 
 var **empty**= 0;
 
+***
+
 **Member functions (so far)**
 
 function **subtractItem**(itemstack : InventoryItem) 
