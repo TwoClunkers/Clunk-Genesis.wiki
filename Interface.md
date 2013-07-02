@@ -2,6 +2,8 @@
 
 The container script has an easy interface that allows the player to move objects among any open objects and their own inventory. We probably can expand on its functionality more, but already it allows easy interaction between the object and the player. 
 
+***
+
 **Members**
 
 These are important to set in the awake or start of the controller script:
