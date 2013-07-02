@@ -8,7 +8,7 @@ The container script has an easy interface that allows the player to move object
 
 These are important to set in the awake or start of the controller script:
 
-var **containerName** : String  //this is the displayed text starting in top left of container.
+var **containerName** : String  //this is the displayed text starting in top left of container. 
 var **size**   //integer total number of slots (max 12 right now).
 var **width**   //integer number of slots per row.
 var **originPos** : Vector3   // this origin should be used as a common point for multiple containers/displays.
