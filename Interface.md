@@ -18,8 +18,9 @@ var **offsetPos** : Vector3   // the offset should give the relative position (t
 In the Furnace Controller I update the origins of each component in the display (controller, and both containers) and so the whole unit moves relative to this.
 
 To control when the container is displayed you use:
-var **isOpen** : boolean
-var **show** : boolean
+
+var **isOpen** : boolean /n
+var **show** : boolean /n
 Both must be true to display the container GUI. This allows a separate "open / close" state that can be static. I use this to hide the container when the player walks out of range, but when it the object is selected again the container will be in the same state. 
 
 The following members should not be used directly, as we want to use member functions. But here they are:
