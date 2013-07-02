@@ -6,3 +6,4 @@ Welcome to the Clunk Wiki!
 * [Inventory](wiki/Inventory)
 * [FX Objects](wiki/FX-Objects)
 * [Items / Blocks](wiki/Items)
+* [Interface / GUI](wiki/Interface)
