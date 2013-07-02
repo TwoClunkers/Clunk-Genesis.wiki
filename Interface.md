@@ -5,10 +5,15 @@ The container script has an easy interface that allows the player to move object
 **Members**
 
 These are important to set in the awake or start of the controller script:
+
 var **containerName** : String  //this is the displayed text starting in top left of container
+
 var **size**   //integer total number of slots (max 12 right now)
+
 var **width**   //integer number of slots per row
+
 var **originPos** : Vector3   // this origin should be used as a common point for multiple containers/displays
+
 var **offsetPos** : Vector3   // the offset should give the relative position (top, left) of this container
 In the Furnace Controller I update the origins of each component in the display (controller, and both containers) and so the whole unit moves relative to this.
 
