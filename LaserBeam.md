@@ -9,3 +9,10 @@ After using `Network.Instantiate()` to create the object, use `InitLaser()` to s
 
 ##### Variables
 * n/a
+
+##### Examples
+Fires a laser beam from {0,0,0} towards {3,4,0} doing 30 damage every 0.2 seconds. The laser ends where it collides with a block or when it reaches 3.0 units on the defined vector. It exists for 0.6 seconds and is rendered using `laserMaterial`.  
+
+    var laserBeamOne : LaserBeam;
+    laserBeamOne.InitLaser(Vector3(0,0,0), Vector3(3,4,0), 30, 3.0, 0.2, 0.6, laserMaterial);
+    laserBeamOne.FireLaser();
