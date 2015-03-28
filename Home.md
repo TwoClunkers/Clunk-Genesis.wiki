@@ -7,3 +7,4 @@ Welcome to the Clunk Wiki!
 * [FX Objects](wiki/FX-Objects)
 * [Items / Blocks](wiki/Items)
 * [Interface / GUI](wiki/Interface)
+* [Mobs](wiki/Mobs)
