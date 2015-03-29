@@ -6,17 +6,17 @@ The image is split into many layers. Light green is the collision capsule.
 Offsets are from the center of the Capsule (x,y,z). The Z axis is perpendicular to the face of the avatar.
   
 **Collider Capsule**
-* Width: 1.4
-* Height: 2.5
+* Width: 0.98
+* Height: 1.75
   
 **Ornament**
-* Height: 0.5
-* Origin(Bottom): 0, 0.75, 0
+* Height: 0.375
+* Origin(Bottom): 0, 0.5, 0
   
 **Body**
-* Height: 1.25
-* Origin(Bottom): 0, -0.5, 0
+* Height: 0.875
+* Origin(Bottom): 0, -0.375, 0
   
 **Drive**
-* Height: 0.75
-* Origin(Top): 0, -0.5, 0
+* Height: 0.5
+* Origin(Top): 0, -0.375, 0
