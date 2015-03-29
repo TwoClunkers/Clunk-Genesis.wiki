@@ -8,3 +8,4 @@
 * The _revive_ trigger is for debugging.
 * _isDead_ is currently unused.  
   
+![](https://cloud.githubusercontent.com/assets/4841483/6883920/751741ba-d584-11e4-89ee-5ab021fbd88b.png)
