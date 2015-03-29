@@ -6,4 +6,5 @@
 * Setting _isFalling_ to true will continuously animate the rat as if it is falling until it is set to false.
 * the _die_ trigger will transition the rat into a dead pose.
 * The _revive_ trigger is for debugging.
-* _isDead_ is currently unused.
+* _isDead_ is currently unused.  
+  
