@@ -7,4 +7,4 @@
 &nbsp;&nbsp;[Items / Blocks](Items / Blocks)  
 &nbsp;&nbsp;[Interface / GUI](Interface / GUI)  
 &nbsp;&nbsp;[Mobs](Mobs)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Rat](Rat)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Rat](Mob:-Rat)  
