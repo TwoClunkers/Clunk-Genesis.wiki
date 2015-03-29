@@ -1,4 +1,7 @@
 ![Bot Avatar Limits](https://cloud.githubusercontent.com/assets/4841483/6887401/453c36fa-d613-11e4-8585-f6fe04d3897d.png)
+This Gimp file is here: \Assets\Resources\Planning\Bot Avatar Template.xcf  
+The image is split into many layers. Light green is the collision capsule.  
+  
 ## Unity dimensions
 Offsets are from the center of the Capsule (x,y,z). The Z axis is perpendicular to the face of the avatar.
   
