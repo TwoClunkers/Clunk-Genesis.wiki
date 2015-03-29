@@ -1,1 +1,7 @@
-[Home](Home)
+[Home](Home)  
+&nbsp;[Bots](Bots)  
+&nbsp;[Inventory](Inventory)  
+&nbsp;[FX Objects](FX Objects)  
+&nbsp;[Items / Blocks](Items / Blocks)  
+&nbsp;[Interface / GUI](Interface / GUI)  
+&nbsp;[Mobs](Mobs)  
