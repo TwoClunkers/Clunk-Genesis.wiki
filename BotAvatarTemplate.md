@@ -1,6 +1,7 @@
 ## Unity dimensions
 Offsets are from the center of the Capsule (x,y,z). The Z axis is perpendicular to the face of the avatar.
   
+
 **Collider Capsule**
 * Width: 1.4
 * Height: 2.5
