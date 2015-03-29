@@ -1,8 +1,7 @@
+![Bot Avatar Limits](https://cloud.githubusercontent.com/assets/4841483/6887401/453c36fa-d613-11e4-8585-f6fe04d3897d.png)
 ## Unity dimensions
 Offsets are from the center of the Capsule (x,y,z). The Z axis is perpendicular to the face of the avatar.
   
-![Bot Avatar Limits](https://cloud.githubusercontent.com/assets/4841483/6887401/453c36fa-d613-11e4-8585-f6fe04d3897d.png)
-
 **Collider Capsule**
 * Width: 1.4
 * Height: 2.5
