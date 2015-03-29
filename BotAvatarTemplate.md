@@ -1,4 +1,4 @@
-![Bot Avatar Limits](https://cloud.githubusercontent.com/assets/4841483/6888240/54e0f7ee-d62c-11e4-9b22-26e7861c977c.png)
+![Bot Avatar Limits](https://cloud.githubusercontent.com/assets/4841483/6888340/d0bd3ccc-d62e-11e4-835c-c3f30f1d2741.png)
 This Gimp file is here: \Assets\Resources\Planning\Bot Avatar Template.xcf  
 The image is split into many layers. Light green is the collision capsule.  
   
