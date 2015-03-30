@@ -9,7 +9,7 @@ Offsets are from the center of the Capsule (x,y,z). The Z axis is perpendicular 
 * Width: 0.98
 * Height: 1.75
   
-**Ornament**
+**Head**
 * Height: 0.375
 * Origin(Bottom): 0, 0.5, 0
   
@@ -19,4 +19,7 @@ Offsets are from the center of the Capsule (x,y,z). The Z axis is perpendicular 
   
 **Drive**
 * Height: 0.5
-* Origin(Top): 0, -0.375, 0
+* Origin(Top): 0, -0.375, 0  
+  
+***
+_Ross: The sizing and offsets above are a good starting point. I think it's too limiting to set a static coordinate as a mount position. Each component should have its own parameters that define where it mounts to other components and how other (child) components can mount to it. This way we can have drives, bodies, and heads of any size, varying the appearance of bots greatly. I also want components to influence the collision capsule- if I put together a small bot it should be able to fit in small places. The mount point should be a vector separate from the origin. Hardpoints for mounting child components should have a location and rotation- imagine having a mining laser mounted on the left of your bot and a Goop launcher on the right side._
