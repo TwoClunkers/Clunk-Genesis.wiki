@@ -15,12 +15,13 @@ When an actor receives a large amount of damage to one of their resource pools t
 * Depleting energy ends all activity.
  * Bots: Goes into "power-save" mode, I imagine some kind of fold-up animation and then a soft blinking red light.
  * Critters: Complete exhaustion, collapses on the ground, out of breath.  
+* Using Energy when at very low levels can expend an amount of Fluid as well as Energy.  
   
 ## Fluid (Alacrity)  
 * The level of fluid an actor maintains directly impacts the speed of their actions. Continuing to attempt movement and activity while oil is depleted has a chance of Gimping Awareness.  
- * Bots: Oil. 
- * Critters: Water. 
-* Very low levels of Fluid increases use of energy per action.  
+ * Bots: Oil / grease. 
+ * Critters: Water / juice. 
+* Very low levels of Fluid increases use of energy per action.   
   
 
 ***
