@@ -1,6 +1,7 @@
 [Home](Home)  
 &nbsp;&nbsp;[Introduction](Introduction)  
 &nbsp;&nbsp;[World](World)  
+&nbsp;&nbsp;[Resource Pools](Resource Pools)  
 &nbsp;&nbsp;[Bots](Bots)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Bot Avatar Template](botAvatarTemplate)  
 &nbsp;&nbsp;[Mobs](Mobs)  
@@ -9,4 +10,4 @@
 &nbsp;&nbsp;[FX Objects](FX Objects)  
 &nbsp;&nbsp;&nbsp;&nbsp;[LaserBeam](LaserBeam)  
 &nbsp;&nbsp;[Items / Blocks](Items / Blocks)  
-&nbsp;&nbsp;[Interface / GUI](Interface / GUI)    
+&nbsp;&nbsp;[Interface / GUI](Interface / GUI)  
