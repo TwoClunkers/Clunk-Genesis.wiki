@@ -7,7 +7,7 @@ When an actor receives a large amount of damage to one of their resource pools t
   
 ## Awareness (Health)  
 * If the actor depletes awareness they can no longer interact directly with anything around them, they are unconscious.
- * Bots: Sensors have been jostled a few too many times and must be completely re-calibrated. For player characters this will be a time-delayed reboot. NPCs do not recover from depleted awareness except by a player's interaction.
+ * Bots: Sensors have been jostled a few too many times and must be completely re-calibrated. For player characters this will be a reboot cycle during which they cannot control their avatar. NPCs do not recover from depleted awareness except by a player's interaction.
  * Critters: Knocked out.  
 * Taking actions at very low levels of awareness has a chance of self-Gimping Energy and Fluid.  
   
