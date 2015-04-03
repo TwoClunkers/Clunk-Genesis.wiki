@@ -14,4 +14,10 @@ For the purposes of this document "actor" refers to both players and NPC AI obje
 ## Fluid (Alacrity)  
 * The level of fluid an actor maintains directly impacts the speed of their actions.
  * Bots: Oil.
- * Critters: Water.
+ * Critters: Water.  
+  
+  
+
+***
+Feedback:
+* <name>: 
