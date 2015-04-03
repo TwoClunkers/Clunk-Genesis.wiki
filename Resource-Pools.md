@@ -1,5 +1,5 @@
 _This is certainly not final, all feedback appreciated._ =o)  
-For the purposes of this document "actor" refers to both players and NPC AI objects. Resource pools in Clunk are not like other games. If you deplete a resource pool it has a serious impact.  
+For the purposes of this document "actor" refers to both players and NPC AI objects. Resource pools in Clunk are not exactly like other games. If you _deplete_ a resource pool it has an impact.  
 
 ## Awareness (Health)  
 * If the actor depletes awareness they can no longer interact with anything around them, they are unconscious.
