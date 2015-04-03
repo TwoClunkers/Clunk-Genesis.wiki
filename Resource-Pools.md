@@ -7,7 +7,7 @@ For the purposes of this document "actor" refers to both players and NPC AI obje
  * Critters: Knocked out.  
   
 ## Energy  
-* Depleting energy ends all activity abruptly.
+* Depleting energy ends all activity.
  * Bots: Goes into "power-save" mode, I imagine some kind of fold-up animation and then a soft blinking red light.
  * Critters: Complete exhaustion, collapses on the ground, out of breath.  
   
