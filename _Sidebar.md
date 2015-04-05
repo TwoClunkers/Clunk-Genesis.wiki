@@ -10,4 +10,5 @@
 &nbsp;&nbsp;[FX Objects](FX Objects)  
 &nbsp;&nbsp;&nbsp;&nbsp;[LaserBeam](LaserBeam)  
 &nbsp;&nbsp;[Items / Blocks](Items / Blocks)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Tools](Tools)  
 &nbsp;&nbsp;[Interface / GUI](Interface / GUI)  
