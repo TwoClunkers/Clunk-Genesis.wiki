@@ -10,5 +10,5 @@
 &nbsp;&nbsp;[FX Objects](FX Objects)  
 &nbsp;&nbsp;&nbsp;&nbsp;[LaserBeam](LaserBeam)  
 &nbsp;&nbsp;[Items / Blocks](Items / Blocks)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Tools](Tools)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Mining Laser](Tool%3A-Mining-Laser)  
 &nbsp;&nbsp;[Interface / GUI](Interface / GUI)  
