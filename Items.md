@@ -1,5 +1,7 @@
-Items are the spice of the game, and we are going to have lots! Items are mined, smelted, fabricated, manufactured or assembled. So we are interested not just in the item, but what components are in it.
-
+Items are the spice of the game, and we are going to have lots! Items are mined, smelted, fabricated, manufactured or assembled. So we are interested not just in the item, but what components are in it.  
+  
+[Mining Laser](/TwoClunkers/Clunk-Genesis/wiki/Tool%3A-Mining-Laser)  
+  
 ## Minable Items
 
 These items may never exist in inventory because they drop different objects than themselves. When mining, the recipe is used to find the chance a particular item will drop. Since they are integers, we should use numbers that show average chance per 100 tries. 
