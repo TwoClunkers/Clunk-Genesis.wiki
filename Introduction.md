@@ -17,4 +17,4 @@ to do - develop player health concept (component based vs. single health bar)
 
 to do - revise block placement functionality for previewing placement
 
-to do - soften camera movement, this will require some modification to the InputController and/or CharacterMotor to make sure camera movement changes don’t interfere with character control. (I believe inputs are being normalized against main camera rotation)
+Done! - soften camera movement, this will require some modification to the InputController and/or CharacterMotor to make sure camera movement changes don’t interfere with character control. (I believe inputs are being normalized against main camera rotation)
