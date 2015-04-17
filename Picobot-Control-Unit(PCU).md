@@ -1,0 +1,2 @@
+## Mechanics
+The PCU executes picobot programs straight from the Picopods that are plugged into it. Each PCU can only have as many Picopods installed as it was designed to hold.  Some Picobot programs require all the PCU's resources to run so new programs will not be able to run until the PCU's resources are available again (global cooldown). Some picobot programs use techniques that can only be effective as long as there is no interference from a similar program running in the same PCU.
