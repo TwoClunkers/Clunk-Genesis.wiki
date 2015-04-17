@@ -2,6 +2,7 @@
 &nbsp;&nbsp;[Introduction](Introduction)  
 &nbsp;&nbsp;[World](World)  
 &nbsp;&nbsp;[Resource Pools](Resource Pools)  
+&nbsp;&nbsp;[Nano Control System](Nano Control System)  
 &nbsp;&nbsp;[Bots](Bots)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Bot Avatar Template](botAvatarTemplate)  
 &nbsp;&nbsp;[Mobs](Mobs)  
