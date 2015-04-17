@@ -1,4 +1,4 @@
-Picobot Programs are run by the [Picobot Control Unit(PCU)](Picobot Control Unit(PCU)). 
+Picobot Programs are run by the [Picobot Control Unit(PCU)](Picobot Control Unit(PCU)). They are usually found stored within Picopods.
   
 ## Variables
 * energyNeeded = How much energy it will cost to run the program. This cost is deducted from the Energy stat at the end of loadDuration.
