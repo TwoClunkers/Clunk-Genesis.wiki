@@ -1,0 +1,1 @@
+A biological memory storage device. [Picobot Program](Picobot Program)s are stored in Picopods. In order to run the program that a picopod contains the picopod must be installed in a [Picobot Control Unit(PCU)](Picobot Control Unit(PCU)).
