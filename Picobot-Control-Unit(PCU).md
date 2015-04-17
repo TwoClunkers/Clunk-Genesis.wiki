@@ -1,8 +1,8 @@
 ## Variables
 * podInstallTime = How long it takes to install a pod in seconds.
-* podRemoveTime = duh.
+* podRemoveTime
 * loadSpeed = Percentage multiplier; How quickly programs load in this PCU.
-* unloadSpeed = duh.
+* unloadSpeed
 * maxPodCount = Maximum number of Picopod slots this PCU can handle. Checked when upgrading Rack.
   
 ## Mechanics
