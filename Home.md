@@ -10,3 +10,4 @@ Welcome to the Clunk Wiki!
 * [Interface / GUI](wiki/Interface)
 * [Mobs](wiki/Mobs)
 * [Resource Pools](wiki/Resource Pools)
+* [Picobots](wiki/Picobots)
