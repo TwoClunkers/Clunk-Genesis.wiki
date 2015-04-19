@@ -1,9 +1,9 @@
-We will probably want this stored in a more accessible medium like an XML database or something, just wanted to put a sample of general concepts here. Trying to name things keeping in mind a bio mob that has a PCU belt can also run Picobot Programs.
+We will probably want this stored in a more accessible medium like an XML database or something, just wanted to put a sample of general concepts here. Keep in mind a bio mob that has a PCU belt can also run Picobot Programs.
   
 # Progression Examples
-### Rudimentary Fix
+### Rudimentary Repair
 * picobotProgramType: Heal1
-* energyNeeded: 10
+* energyCost: 10
 * loadDuration: 2
 * unloadDuration: 0.5
 * duration: 0
@@ -12,9 +12,9 @@ We will probably want this stored in a more accessible medium like an XML databa
 * **effects**
  * awareness: +5
   
-### Minor Fix
+### Minor Repair
 * picobotProgramType: Heal1
-* energyNeeded: 20
+* energyCost: 20
 * loadDuration: 2
 * unloadDuration: 0.5
 * duration: 0
@@ -23,9 +23,9 @@ We will probably want this stored in a more accessible medium like an XML databa
 * **effects**
  * awareness: +10
   
-### Competent Fix
+### Competent Repair
 * picobotProgramType: Heal2
-* energyNeeded: 40
+* energyCost: 40
 * loadDuration: 2
 * unloadDuration: 0.5
 * duration: 0
@@ -34,9 +34,9 @@ We will probably want this stored in a more accessible medium like an XML databa
 * **effects**
  * awareness: +20
   
-### Fix
+### Repair
 * picobotProgramType: Heal2
-* energyNeeded: 80
+* energyCost: 80
 * loadDuration: 2
 * unloadDuration: 0.5
 * duration: 0
@@ -46,9 +46,9 @@ We will probably want this stored in a more accessible medium like an XML databa
  * awareness: +40
   
 # Buff Examples
-### Rudimentary Active Fixing
+### Rudimentary Active Repairs
 * picobotProgramType: HealOverTime1
-* energyNeeded: 40
+* energyCost: 40
 * loadDuration: 3
 * unloadDuration: 0.25
 * duration: 10 minutes
@@ -59,7 +59,7 @@ We will probably want this stored in a more accessible medium like an XML databa
   
 ### Rudimentary Awareness Enhancement
 * picobotProgramType: AwarenessBuff1
-* energyNeeded: 60
+* energyCost: 60
 * loadDuration: 3
 * unloadDuration: 1.0
 * duration: 10 minutes
