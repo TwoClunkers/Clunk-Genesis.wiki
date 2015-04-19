@@ -2,11 +2,8 @@ Picobot Programs are run by the [Picobot Control Unit(PCU)](Picobot Control Unit
   
 ## Variables
 * picobotProgramType = Type/Class of program. Some programs cannot run at the same time as other programs of the same class.
-* Execution Cost:
- * awarenessCost = Initial Awareness cost to run the program.
- * energyCost = Initial Energy cost to run the program.
- * fluidCost = Initial Fluid cost to run the program.
-* execRequirements = List of requirements to run the program including Stat requirement and any other conditions.
+* executionCost = List of initial costs to begin executing the program. Can include resource pools, inventory items. Common costs: energyCost, awarenessCost, fluidCost
+* execRequirements = List of requirements to run the program including any Stat, resource pool, inventory item, or world objects. (ie. minimum Energy, special item in inventory, minimum Intelligence)
 * loadDuration = How long it takes to load the program.
 * unloadDuration = (cooldown) How long until this program can be used again.
 * duration = How long the program will be active.
