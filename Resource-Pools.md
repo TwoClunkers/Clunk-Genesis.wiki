@@ -1,7 +1,6 @@
 > _actorStats.js_  
   
-  .
-> _This document needs updating per recent changes in a Google Sheet that is not shared on this website._
+**_This document needs updating per recent changes in a Google Sheet that is not shared on this website._**  
   
 For the purposes of this document "actor" refers to both players and NPC AI objects. Resource pools in Clunk are not exactly like other games. If you _deplete_ a resource pool it has an impact.  
   
