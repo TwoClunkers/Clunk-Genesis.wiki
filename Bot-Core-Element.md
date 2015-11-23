@@ -1,0 +1,5 @@
+In order to spawn a variety of bots that can change all sorts of parts, we need a "core" that can act as a parent. This may not be represented graphically as it would always be covered by other parts. However, it is important to be able to rotate parts in reference to this core. 
+
+For example, the drive turns to the direction of travel before moving the bot in that direction. If the entire bot is being rotated, than the middle and upper sections would be rotated, possibly throwing off targeting or other operations. By having a core, each of the parts may rotate independently. 
+
+Players should start with a MRD3 or Modular Roving Droid with 3 sections. However, the world should also contain MRD2 (similar to MRD3 but lacking the topmost section). Also MSD1 or MSD2, which are Modular Stationary Droids with 1 or 2 sections, respectively. All Bots have some capacity for AI.
